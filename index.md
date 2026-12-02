@@ -9,6 +9,12 @@ What you're refering to as Linux, is in fact, **GNU/Linux**, or as I've recently
 
 [Source](https://stallman-copypasta.github.io/)
 
+<p align="center">
+  <img src="linus.png" alt="Innocent Picture of Linus Torvalds" width="400">
+</p>
+
+<!-- 
 ![Linus Torvalds](linus.png)
+-->
 
 <sub>There really is a Linux, and these people are using it, but it is just a part of the system they use. Linux is the kernel: the program in the system that allocates the machine's resources to the other programs that you run. The kernel is an essential part of an operating system, but useless by itself; it can only function in the context of a complete operating system. Linux is normally used in combination with the GNU operating system: the whole system is basically GNU with Linux added, or GNU/Linux. All the so-called Linux distributions are really distributions of GNU/Linux!</sub>
