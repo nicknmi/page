@@ -7,3 +7,5 @@ What you're refering to as Linux, is in fact, **GNU/Linux**, or as I've recently
 > Through a peculiar turn of events, the version of GNU which is widely used today is often called Linux
 
 [Source](https://stallman-copypasta.github.io/)
+
+![Linus Torvalds](linus.png)
